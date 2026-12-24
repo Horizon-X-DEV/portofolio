@@ -1,10 +1,11 @@
 /* =========================================================
-   HorizonX — script.js
+   HorizonX - script.js
    Vanilla JavaScript, tanpa framework.
    ========================================================= */
 (function () {
     'use strict';
 
+    var desktopQuery = window.matchMedia('(min-width: 720px)');
     var reduceMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
 
     function prefersReducedMotion() {
@@ -12,7 +13,7 @@
     }
 
     /* =====================================================
-       1. NAVBAR — sticky state + mobile menu
+       1. NAVBAR - sticky state + mobile menu
        ===================================================== */
     var navbar = document.getElementById('navbar');
     var navToggle = document.getElementById('navToggle');
@@ -39,7 +40,7 @@
         if (!navLinks || !navToggle) return;
         navLinks.classList.add('open');
         navToggle.setAttribute('aria-expanded', 'true');
-        navToggle.setAttribute('aria-label', 'Tutup menu navigasi');
+        navToggle.setAttribute('aria-label', 'Close navigation menu');
         setMenuIcon(true);
     }
 
@@ -47,7 +48,7 @@
         if (!navLinks || !navToggle) return;
         navLinks.classList.remove('open');
         navToggle.setAttribute('aria-expanded', 'false');
-        navToggle.setAttribute('aria-label', 'Buka menu navigasi');
+        navToggle.setAttribute('aria-label', 'Open navigation menu');
         setMenuIcon(false);
     }
 
@@ -76,12 +77,18 @@
             }
         });
 
-        /* Tutup saat kembali ke layout desktop */
-        window.addEventListener('resize', function () {
-            if (window.innerWidth > 780 && isMenuOpen()) {
+        /* Tutup saat layout berubah menjadi desktop */
+        function handleBreakpointChange(event) {
+            if (event.matches && isMenuOpen()) {
                 closeMenu();
             }
-        });
+        }
+
+        if (typeof desktopQuery.addEventListener === 'function') {
+            desktopQuery.addEventListener('change', handleBreakpointChange);
+        } else if (typeof desktopQuery.addListener === 'function') {
+            desktopQuery.addListener(handleBreakpointChange);
+        }
     }
 
     /* =====================================================
@@ -132,6 +139,8 @@
 
     /* =====================================================
        3. ANIMASI REVEAL saat masuk viewport
+       Kelas .js-ready baru ditambahkan di sini, sehingga
+       konten tetap terlihat jika script.js gagal dimuat.
        ===================================================== */
     var revealElements = document.querySelectorAll('.reveal');
 
@@ -143,6 +152,8 @@
                 el.classList.add('is-visible');
             });
         } else {
+            document.documentElement.classList.add('js-ready');
+
             var revealObserver = new IntersectionObserver(function (entries, observer) {
                 entries.forEach(function (entry) {
                     if (entry.isIntersecting) {
@@ -151,8 +162,8 @@
                     }
                 });
             }, {
-                threshold: 0.12,
-                rootMargin: '0px 0px -40px 0px'
+                threshold: 0.08,
+                rootMargin: '0px 0px -36px 0px'
             });
 
             Array.prototype.forEach.call(revealElements, function (el) {
@@ -162,7 +173,7 @@
     }
 
     /* =====================================================
-       4. SCROLL HANDLER — aktif navbar + tombol ke atas
+       4. SCROLL HANDLER - aktif navbar + tombol ke atas
        ===================================================== */
     var toTop = document.getElementById('toTop');
     var sectionEntries = [];
@@ -202,7 +213,7 @@
             var isActive = entry === current;
             entry.link.classList.toggle('active', isActive);
             if (isActive) {
-                entry.link.setAttribute('aria-current', 'true');
+                entry.link.setAttribute('aria-current', 'location');
             } else {
                 entry.link.removeAttribute('aria-current');
             }

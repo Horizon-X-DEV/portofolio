@@ -4,48 +4,63 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="HorizonX — Creative FullStack Web Developer. Portofolio, keahlian, dan kontak.">
+    <title>HorizonX — Creative Full-Stack Web Developer</title>
+    <meta name="description"
+        content="HorizonX is a creative full-stack web developer building clean, fast, and responsive websites. Explore selected projects, skills, and get in touch.">
+    <meta name="author" content="HorizonX">
     <meta name="theme-color" content="#212529">
-    <title>HorizonX — Creative FullStack Web Developer</title>
+    <meta name="color-scheme" content="dark">
+    <link rel="canonical" href="https://horizon-x-dev.github.io/a/">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
-    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="HorizonX — Creative Full-Stack Web Developer">
+    <meta property="og:description"
+        content="Clean, fast, and responsive websites. Explore selected projects, skills, and get in touch.">
+    <meta property="og:url" content="https://horizon-x-dev.github.io/a/">
+    <meta property="og:image" content="https://horizon-x-dev.github.io/a/assets/logo.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="HorizonX — Creative Full-Stack Web Developer">
+    <meta name="twitter:description"
+        content="Clean, fast, and responsive websites. Explore selected projects, skills, and get in touch.">
+
+    <!-- Ikon -->
+    <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+    <!-- Font & ikon di-host lokal di folder assets/ -->
+    <link rel="stylesheet" href="assets/icons/boxicons.min.css">
     <link rel="stylesheet" href="style.css">
-
-    <!-- Menandai bahwa JS aktif. Jika JS gagal dimuat, konten tetap terlihat. -->
-    <script>document.documentElement.classList.add('js');</script>
 </head>
 
 <body>
 
-    <a class="skip-link" href="#home">Lewati ke konten utama</a>
+    <a class="skip-link" href="#home">Skip to main content</a>
 
     <!-- ================= NAVBAR ================= -->
     <header class="navbar" id="navbar">
-        <nav class="nav-inner" aria-label="Navigasi utama">
+        <nav class="nav-inner" aria-label="Primary">
             <a href="#home" class="brand">HorizonX</a>
 
-            <button class="nav-toggle" id="navToggle" type="button" aria-label="Buka menu navigasi"
+            <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation menu"
                 aria-expanded="false" aria-controls="primaryNav">
-                <i class='bx bx-menu' aria-hidden="true"></i>
+                <i class="bx bx-menu" aria-hidden="true"></i>
             </button>
 
             <ul class="nav-links" id="primaryNav">
                 <li><a class="nav-link" href="#home">Home</a></li>
                 <li><a class="nav-link" href="#about">About</a></li>
                 <li><a class="nav-link" href="#skills">Skills</a></li>
+                <li><a class="nav-link" href="#projects">Projects</a></li>
                 <li><a class="nav-link" href="#contact">Contact</a></li>
                 <li class="nav-cta-mobile">
-                    <a class="hire-btn"
+                    <a class="btn btn-primary"
                         href="https://wa.me/6281919772045?text=Halo%20HorizonX%2C%20saya%20ingin%20menghubungi%20Anda%20mengenai%20proyek."
                         target="_blank" rel="noopener noreferrer">Hire Me</a>
                 </li>
             </ul>
 
-            <a class="hire-btn nav-cta"
+            <a class="btn btn-primary nav-cta"
                 href="https://wa.me/6281919772045?text=Halo%20HorizonX%2C%20saya%20ingin%20menghubungi%20Anda%20mengenai%20proyek."
                 target="_blank" rel="noopener noreferrer">Hire Me</a>
         </nav>
@@ -54,140 +69,211 @@
     <main>
 
         <!-- ================= HERO ================= -->
-        <section class="main" id="home">
-            <h1 class="hero-heading">
-                <span class="hero-greet">Hi, I Am <span class="hero-name">HorizonX</span></span>
-                <span class="hero-title">Creative FullStack Web Developer</span>
-            </h1>
-            <p class="subtitle">I design and code beautifully simple things — and I love what I do.</p>
+        <section class="hero" id="home" aria-labelledby="hero-title">
+            <div class="hero-inner">
+                <div class="hero-content">
+                    <h1 class="hero-heading" id="hero-title">
+                        <span class="hero-greet">Hi, I Am <span class="hero-name">HorizonX</span></span>
+                        <span class="hero-title">Creative Full-Stack Web Developer</span>
+                    </h1>
+                    <p class="hero-subtitle">I design and code beautifully simple things — and I love what I do.</p>
 
-            <div class="hero-actions">
-                <a class="hire-btn"
-                    href="https://wa.me/6281919772045?text=Halo%20HorizonX%2C%20saya%20ingin%20menghubungi%20Anda%20mengenai%20proyek."
-                    target="_blank" rel="noopener noreferrer">Hire Me</a>
-                <a class="email-btn" href="mailto:horizonx.developer@gmail.com"
-                    aria-label="Kirim email ke HorizonX">
-                    <i class='bx bx-envelope' aria-hidden="true"></i> Email Me
-                </a>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary"
+                            href="https://wa.me/6281919772045?text=Halo%20HorizonX%2C%20saya%20ingin%20menghubungi%20Anda%20mengenai%20proyek."
+                            target="_blank" rel="noopener noreferrer">Hire Me</a>
+                        <a class="btn btn-outline" href="mailto:horizonx.developer@gmail.com">
+                            <i class="bx bx-envelope" aria-hidden="true"></i> Email Me
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <img src="assets/logo.png" alt="HorizonX logo" width="500" height="500">
+                </div>
             </div>
-
-            <img src="logo.png" alt="Logo HorizonX" width="200" height="200">
         </section>
 
-        <!-- ================= STATISTIK ================= -->
-        <section class="guarantee" aria-label="Statistik singkat">
-            <div class="item">
-                <div class="icon" aria-hidden="true">
-                    <i class='bx bx-check-shield'></i>
-                </div>
-                <div class="info">
-                    <h3>+5</h3>
-                    <p>Years Of Experiences</p>
-                </div>
-                <i class='bx bx-chevron-right' aria-hidden="true"></i>
-            </div>
+        <!-- ================= HOW I WORK (prinsip kerja, bukan statistik) ================= -->
+        <section class="principles" aria-labelledby="principles-title">
+            <div class="principles-inner">
+                <h2 class="pill" id="principles-title">How I Work</h2>
 
-            <div class="item">
-                <div class="icon" aria-hidden="true">
-                    <i class='bx bx-check-circle'></i>
-                </div>
-                <div class="info">
-                    <h3>+100</h3>
-                    <p>Completed Projects</p>
-                </div>
-                <i class='bx bx-chevron-right' aria-hidden="true"></i>
-            </div>
-
-            <div class="item">
-                <div class="icon" aria-hidden="true">
-                    <i class='bx bx-laugh'></i>
-                </div>
-                <div class="info">
-                    <h3>+50</h3>
-                    <p>Happy Clients</p>
-                </div>
-                <i class='bx bx-chevron-right' aria-hidden="true"></i>
+                <ul class="principles-list">
+                    <li class="principle">
+                        <span class="principle-icon" aria-hidden="true"><i class="bx bx-code-alt"></i></span>
+                        <div class="principle-text">
+                            <h3>Clean, semantic markup</h3>
+                            <p>Structured HTML that is easy to read, maintain, and build on.</p>
+                        </div>
+                    </li>
+                    <li class="principle">
+                        <span class="principle-icon" aria-hidden="true"><i class="bx bx-devices"></i></span>
+                        <div class="principle-text">
+                            <h3>Responsive by default</h3>
+                            <p>Layouts that adapt smoothly from small phones to wide screens.</p>
+                        </div>
+                    </li>
+                    <li class="principle">
+                        <span class="principle-icon" aria-hidden="true"><i class="bx bx-check-shield"></i></span>
+                        <div class="principle-text">
+                            <h3>Accessible and lightweight</h3>
+                            <p>Clear contrast, keyboard-friendly controls, and fast-loading pages.</p>
+                        </div>
+                    </li>
+                </ul>
             </div>
         </section>
 
         <!-- ================= ABOUT ================= -->
-        <h2 class="seprator">Who I Am</h2>
+        <section class="section about" id="about" aria-labelledby="about-title">
+            <div class="about-grid reveal">
+                <header class="about-head">
+                    <p class="pill">Who I Am</p>
+                    <h2 class="section-title" id="about-title">About Me</h2>
+                </header>
 
-        <section class="about" id="about">
-            <div class="info reveal">
-                <h3>About Me</h3>
-                <p>
-                    I'm HorizonX — a creative full-stack web developer focused on building clean, fast, and
-                    responsive interfaces. I enjoy turning ideas into working products: from structuring the
-                    markup and styling the layout, all the way to wiring up the logic behind it.
-                </p>
-                <p>
-                    I care about detail, accessibility, and code that stays easy to maintain. I'm always open
-                    to new projects, collaborations, and challenges. If you have something in mind, let's talk
-                    about it.
-                </p>
+                <div class="about-body">
+                    <p class="lead">
+                        I'm HorizonX — a creative full-stack web developer focused on building clean, fast, and
+                        responsive interfaces. I enjoy turning ideas into working products: from structuring the
+                        markup and styling the layout, all the way to wiring up the logic behind it.
+                    </p>
+                    <p>
+                        I care about detail, accessibility, and code that stays easy to maintain. I'm always open
+                        to new projects, collaborations, and challenges. If you have something in mind, let's talk
+                        about it.
+                    </p>
+                </div>
 
-                <div class="btn-row">
-                    <a class="hire-btn"
+                <div class="about-actions">
+                    <a class="btn btn-primary"
                         href="https://wa.me/6281919772045?text=Halo%20HorizonX%2C%20saya%20ingin%20menghubungi%20Anda%20mengenai%20proyek."
                         target="_blank" rel="noopener noreferrer">Hire Me</a>
-                    <a class="email-btn" href="mailto:horizonx.developer@gmail.com"
-                        aria-label="Kirim email ke HorizonX">
-                        <i class='bx bx-envelope' aria-hidden="true"></i> Email Me
+                    <a class="btn btn-outline" href="mailto:horizonx.developer@gmail.com">
+                        <i class="bx bx-envelope" aria-hidden="true"></i> Email Me
                     </a>
                 </div>
             </div>
         </section>
 
         <!-- ================= SKILLS ================= -->
-        <h2 class="seprator">My Skills</h2>
-
-        <section class="skills" id="skills">
-            <div class="left reveal">
-                <div class="info">
-                    <h3>What My Programming Skills Include</h3>
+        <section class="section skills" id="skills" aria-labelledby="skills-title">
+            <div class="skills-grid">
+                <header class="skills-head reveal">
+                    <p class="pill">My Skills</p>
+                    <h2 class="section-title" id="skills-title">What My Programming Skills Include</h2>
                     <p>
                         I develop simple, intuitive, and responsive user interfaces that help users get things
                         done with less effort and time. These are the technologies I use day to day.
                     </p>
-                </div>
+                </header>
 
-                <div class="btn-row">
-                    <a class="hire-btn"
-                        href="https://wa.me/6281919772045?text=Halo%20HorizonX%2C%20saya%20ingin%20menghubungi%20Anda%20mengenai%20proyek."
-                        target="_blank" rel="noopener noreferrer">Hire Me</a>
-                    <a class="email-btn" href="mailto:horizonx.developer@gmail.com"
-                        aria-label="Kirim email ke HorizonX">
-                        <i class='bx bx-envelope' aria-hidden="true"></i> Email Me
-                    </a>
-                </div>
+                <ul class="skills-list reveal" aria-label="Technologies I use">
+                    <li class="skill"><i class="bx bxl-html5" aria-hidden="true"></i><span>HTML5</span></li>
+                    <li class="skill"><i class="bx bxl-css3" aria-hidden="true"></i><span>CSS3</span></li>
+                    <li class="skill"><i class="bx bxl-javascript" aria-hidden="true"></i><span>JavaScript</span></li>
+                    <li class="skill"><i class="bx bxl-typescript" aria-hidden="true"></i><span>TypeScript</span></li>
+                    <li class="skill"><i class="bx bxl-git" aria-hidden="true"></i><span>Git</span></li>
+                    <li class="skill"><i class="bx bxl-bootstrap" aria-hidden="true"></i><span>Bootstrap</span></li>
+                    <li class="skill"><i class="bx bxl-php" aria-hidden="true"></i><span>PHP</span></li>
+                    <li class="skill"><i class="bx bxl-sass" aria-hidden="true"></i><span>Sass</span></li>
+                    <li class="skill"><i class="bx bxl-tailwind-css" aria-hidden="true"></i><span>Tailwind</span></li>
+                    <li class="skill"><i class="bx bxl-mongodb" aria-hidden="true"></i><span>MongoDB</span></li>
+                    <li class="skill"><i class="bx bxl-graphql" aria-hidden="true"></i><span>GraphQL</span></li>
+                    <li class="skill"><i class="bx bxl-jquery" aria-hidden="true"></i><span>jQuery</span></li>
+                </ul>
             </div>
+        </section>
 
-            <ul class="right reveal" role="list" aria-label="Teknologi yang saya gunakan">
-                <li class="item" tabindex="0"><i class='bx bxl-html5' aria-hidden="true"></i><span>HTML5</span></li>
-                <li class="item" tabindex="0"><i class='bx bxl-css3' aria-hidden="true"></i><span>CSS3</span></li>
-                <li class="item" tabindex="0"><i class='bx bxl-javascript' aria-hidden="true"></i><span>JavaScript</span></li>
-                <li class="item" tabindex="0"><i class='bx bxl-typescript' aria-hidden="true"></i><span>TypeScript</span></li>
-                <li class="item" tabindex="0"><i class='bx bxl-git' aria-hidden="true"></i><span>Git</span></li>
-                <li class="item" tabindex="0"><i class='bx bxl-bootstrap' aria-hidden="true"></i><span>Bootstrap</span></li>
-                <li class="item" tabindex="0"><i class='bx bxl-php' aria-hidden="true"></i><span>PHP</span></li>
-                <li class="item" tabindex="0"><i class='bx bxl-sass' aria-hidden="true"></i><span>Sass</span></li>
-                <li class="item" tabindex="0"><i class='bx bxl-tailwind-css' aria-hidden="true"></i><span>Tailwind</span></li>
-                <li class="item" tabindex="0"><i class='bx bxl-mongodb' aria-hidden="true"></i><span>MongoDB</span></li>
-                <li class="item" tabindex="0"><i class='bx bxl-graphql' aria-hidden="true"></i><span>GraphQL</span></li>
-                <li class="item" tabindex="0"><i class='bx bxl-jquery' aria-hidden="true"></i><span>jQuery</span></li>
-            </ul>
+        <!-- ================= PROJECTS (hanya proyek nyata) ================= -->
+        <section class="section projects" id="projects" aria-labelledby="projects-title">
+            <header class="section-head reveal">
+                <p class="pill">Selected Work</p>
+                <h2 class="section-title" id="projects-title">Projects</h2>
+                <p class="section-lead">
+                    A few real projects I've built. Each entry links to the live site, the public source code,
+                    or both.
+                </p>
+            </header>
+
+            <ol class="project-list">
+                <li class="project reveal">
+                    <span class="project-index" aria-hidden="true">01</span>
+                    <div class="project-body">
+                        <h3 class="project-title">Gatha AI Chatbot</h3>
+                        <p class="project-desc">
+                            A pixel-themed AI chat app built with vanilla JavaScript. It talks to a serverless API,
+                            shows typing feedback, and handles errors gracefully.
+                        </p>
+                        <ul class="project-tags" aria-label="Technologies">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                            <li>Serverless API</li>
+                        </ul>
+                    </div>
+                    <div class="project-links">
+                        <a class="project-link" href="https://github.com/Horizon-X-DEV/chatbot" target="_blank"
+                            rel="noopener noreferrer">Source code <i class="bx bx-link-external" aria-hidden="true"></i></a>
+                    </div>
+                </li>
+
+                <li class="project reveal">
+                    <span class="project-index" aria-hidden="true">02</span>
+                    <div class="project-body">
+                        <h3 class="project-title">Gatha — Web Development</h3>
+                        <p class="project-desc">
+                            A link-in-bio landing page for a web development brand. It brings social profiles,
+                            portfolio, and WhatsApp contact together on one page.
+                        </p>
+                        <ul class="project-tags" aria-label="Technologies">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                    </div>
+                    <div class="project-links">
+                        <a class="project-link" href="https://horizon-x-dev.github.io/LinkTree_Gatha/" target="_blank"
+                            rel="noopener noreferrer">Live site <i class="bx bx-link-external" aria-hidden="true"></i></a>
+                        <a class="project-link" href="https://github.com/Horizon-X-DEV/LinkTree_Gatha" target="_blank"
+                            rel="noopener noreferrer">Source code <i class="bx bx-link-external" aria-hidden="true"></i></a>
+                    </div>
+                </li>
+
+                <li class="project reveal">
+                    <span class="project-index" aria-hidden="true">03</span>
+                    <div class="project-body">
+                        <h3 class="project-title">m1sb1sm4n</h3>
+                        <p class="project-desc">
+                            A personal link-in-bio page that gathers social profiles, a WhatsApp channel, a top-up
+                            store, and business contact in one place.
+                        </p>
+                        <ul class="project-tags" aria-label="Technologies">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                    </div>
+                    <div class="project-links">
+                        <a class="project-link" href="https://horizon-x-dev.github.io/LinkTree_m1sb1sm4n/" target="_blank"
+                            rel="noopener noreferrer">Live site <i class="bx bx-link-external" aria-hidden="true"></i></a>
+                        <a class="project-link" href="https://github.com/Horizon-X-DEV/LinkTree_m1sb1sm4n" target="_blank"
+                            rel="noopener noreferrer">Source code <i class="bx bx-link-external" aria-hidden="true"></i></a>
+                    </div>
+                </li>
+            </ol>
         </section>
 
     </main>
 
     <!-- ================= FOOTER / CONTACT ================= -->
-    <footer id="contact">
+    <footer class="site-footer" id="contact">
         <div class="footer-inner">
 
             <div class="start reveal">
                 <div class="start-text">
-                    <h3>Start a project</h3>
+                    <h2>Start a project</h2>
                     <p>Interested in working together? Let's set up a chat — WhatsApp is the fastest way to reach me.</p>
                 </div>
                 <a class="start-btn"
@@ -198,52 +284,69 @@
             <div class="cols">
 
                 <div class="about-col">
-                    <h3>HorizonX</h3>
-                    <p>Creative FullStack Developer</p>
-                    <p class="footer-contact">
-                        <i class='bx bx-envelope' aria-hidden="true"></i>
-                        <a href="mailto:horizonx.developer@gmail.com">horizonx.developer@gmail.com</a>
-                    </p>
-                    <p class="footer-contact">
-                        <i class='bx bxl-whatsapp' aria-hidden="true"></i>
-                        <a href="https://wa.me/6281919772045?text=Halo%20HorizonX%2C%20saya%20ingin%20menghubungi%20Anda%20mengenai%20proyek."
-                            target="_blank" rel="noopener noreferrer">+62 819-1977-2045</a>
-                    </p>
+                    <p class="footer-brand">HorizonX</p>
+                    <p>Creative Full-Stack Web Developer</p>
+                    <ul class="footer-contacts">
+                        <li>
+                            <a href="mailto:horizonx.developer@gmail.com">
+                                <i class="bx bx-envelope" aria-hidden="true"></i>
+                                <span>horizonx.developer@gmail.com</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://wa.me/6281919772045?text=Halo%20HorizonX%2C%20saya%20ingin%20menghubungi%20Anda%20mengenai%20proyek."
+                                target="_blank" rel="noopener noreferrer">
+                                <i class="bx bxl-whatsapp" aria-hidden="true"></i>
+                                <span>+62 819-1977-2045</span>
+                            </a>
+                        </li>
+                    </ul>
                 </div>
 
-                <nav class="links-col" aria-label="Tautan berguna">
-                    <h4>Useful Links</h4>
-                    <a href="#home">Home</a>
-                    <a href="#about">About</a>
-                    <a href="#skills">Skills</a>
-                    <a href="#contact">Contact</a>
+                <nav class="links-col" aria-labelledby="footer-links-title">
+                    <h2 class="footer-heading" id="footer-links-title">Useful Links</h2>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
                 </nav>
 
-                <nav class="links-col" aria-label="Media sosial dan kontak">
-                    <h4>Connect</h4>
-                    <a href="https://www.instagram.com/horizon_xcorp?utm_source=ig_web_button_share_sheet&amp;xtok=ZDNlZDc0MzIxNw=="
-                        target="_blank" rel="noopener noreferrer">
-                        <i class='bx bxl-instagram' aria-hidden="true"></i> Instagram
-                    </a>
-                    <a href="https://github.com/Horizon-X-DEV" target="_blank" rel="noopener noreferrer">
-                        <i class='bx bxl-github' aria-hidden="true"></i> GitHub
-                    </a>
-                    <a href="mailto:horizonx.developer@gmail.com">
-                        <i class='bx bx-envelope' aria-hidden="true"></i> Email
-                    </a>
+                <nav class="links-col" aria-labelledby="footer-connect-title">
+                    <h2 class="footer-heading" id="footer-connect-title">Connect</h2>
+                    <ul>
+                        <li>
+                            <a href="https://www.instagram.com/horizon_xcorp?utm_source=ig_web_button_share_sheet&amp;xtok=ZDNlZDc0MzIxNw=="
+                                target="_blank" rel="noopener noreferrer">
+                                <i class="bx bxl-instagram" aria-hidden="true"></i> Instagram
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/Horizon-X-DEV" target="_blank" rel="noopener noreferrer">
+                                <i class="bx bxl-github" aria-hidden="true"></i> GitHub
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:horizonx.developer@gmail.com">
+                                <i class="bx bx-envelope" aria-hidden="true"></i> Email
+                            </a>
+                        </li>
+                    </ul>
                 </nav>
 
             </div>
 
             <div class="footer-bottom">
-                <p>&copy; <span id="year">2025</span> HorizonX. All rights reserved.</p>
+                <p>&copy; <span id="year">2026</span> HorizonX. All rights reserved.</p>
             </div>
 
         </div>
     </footer>
 
-    <button class="to-top" id="toTop" type="button" aria-label="Kembali ke atas">
-        <i class='bx bx-up-arrow-alt' aria-hidden="true"></i>
+    <button class="to-top" id="toTop" type="button" aria-label="Back to top">
+        <i class="bx bx-up-arrow-alt" aria-hidden="true"></i>
     </button>
 
     <script src="script.js" defer></script>
