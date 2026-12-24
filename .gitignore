@@ -1,0 +1,17 @@
+# Dependensi (jika suatu saat memakai tooling)
+node_modules/
+
+# Rahasia & konfigurasi lingkungan lokal
+.env
+.env.*
+!.env.example
+
+# Berkas sistem & editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+
+# Hasil pengujian lokal
+test-results/
+playwright-report/
