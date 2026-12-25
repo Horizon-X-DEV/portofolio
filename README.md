@@ -3,8 +3,8 @@
 Website portofolio statis milik **HorizonX** — Creative Full-Stack Web Developer.
 Dibangun dengan HTML, CSS, dan JavaScript murni (tanpa framework dan tanpa proses build).
 
-- Live: <https://horizon-x-dev.github.io/a/>
-- Repositori: <https://github.com/Horizon-X-DEV/a>
+- Live: <https://horizon-x-dev.github.io/portofolio/>
+- Repositori: <https://github.com/Horizon-X-DEV/portofolio>
 
 ## Struktur file
 
@@ -41,7 +41,7 @@ tetapi beberapa browser dapat membatasi fitur tertentu pada protokol `file://`.
   membutuhkan server. GitHub Pages hanya melayani file statis.
 - **Mobile-first.** Breakpoint utama: 600px, 640px, 720px (navbar penuh), 768px, dan 960px.
 - **Aset lokal.** Font dan ikon di-host sendiri di `assets/` sehingga tidak bergantung CDN.
-  Semua path relatif agar tetap berjalan di subfolder GitHub Pages (`/a/`).
+  Semua path relatif agar tetap berjalan di subfolder GitHub Pages (`/portofolio/`).
 - **Aksesibilitas.** HTML semantik, skip link, fokus keyboard yang terlihat, kontras warna
   terjaga, dukungan `prefers-reduced-motion`, dan konten tetap tampil tanpa JavaScript.
 - **Publikasi.** GitHub Pages diatur dari branch `main`, folder root (`/`).
