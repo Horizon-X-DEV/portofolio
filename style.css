@@ -536,14 +536,6 @@ button {
     aspect-ratio: 1;
 }
 
-.hero-visual::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    border-radius: 50%;
-    background: radial-gradient(circle at 50% 45%, rgba(255, 183, 66, .16), rgba(255, 183, 66, 0) 68%);
-}
-
 .hero-visual::after {
     content: "";
     position: absolute;
@@ -939,6 +931,29 @@ button {
     font-size: .75rem;
     font-weight: 500;
     line-height: 1.5;
+}
+
+.project-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-top: 14px;
+    padding: 4px 11px;
+    background: rgba(255, 183, 66, .08);
+    border: 1px solid rgba(255, 183, 66, .35);
+    border-radius: 999px;
+    color: var(--accent);
+    font-size: .75rem;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.project-status::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
 }
 
 .project-links {
